@@ -5,7 +5,7 @@ Flags machines likely to fail from sensor readings and explains why.
 ## Data
 [AI4I 2020 Predictive Maintenance](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
 from the UCI repository (CC BY 4.0). The data is **synthetic**, so results do not show
-how this would perform on real machines. Put `ai4i2020.csv` in this folder.
+how this would perform on real machines. A copy, `ai4i2020.csv` is included in this repository.
 
 ## Run
     pip install -r requirements.txt
